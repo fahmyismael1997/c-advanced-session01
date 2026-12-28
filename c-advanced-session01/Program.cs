@@ -96,6 +96,11 @@
             //if T is a multiple of these Types like class ,interface , parameter less constractor
             ////public class fulltime<T>where T : Parson,IRepository,new()
             #endregion
+
+            #region Question 13
+            //Q13: What does the 'default' keyword do in generics? 
+            //will return the defult value of the type at runTime like int =0,string =null 
+            #endregion
         }
 
         public static void Swap<T>(ref T a, ref T b) 
