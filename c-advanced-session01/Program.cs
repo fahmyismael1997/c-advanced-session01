@@ -14,9 +14,19 @@
             #region Question 2
             /*Q2: Write a generic class Container<T> with Add and Get 
             methods.*/
-            Container<string> container = new Container<string>();
-            container.Add("Car");
-            Console.WriteLine(container.Get());
+
+            //Container<string> container = new Container<string>();
+            //container.Add("Car");
+            //Console.WriteLine(container.Get());
+            #endregion
+
+            #region Question 3
+            /*:What are multiple type parameters? Write Pair<TKey, 
+             TValue>.*/
+
+            Pair<string,int> pair=new Pair<string, int>("bus",13);
+            Console.WriteLine(pair);
+
             #endregion
         }
     }
