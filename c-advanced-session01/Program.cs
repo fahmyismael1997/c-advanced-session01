@@ -58,7 +58,15 @@
 
             // if T is a stract can make only or any value types can do with this function 
             //like where T : struct
-            
+
+            #endregion
+
+            #region Qurstion 8
+            //Q8: What is the 'class' constraint? Write an example. 
+
+            //if T a class can make only or any reference type like string class 
+            // where T : class
+
             #endregion
         }
 
