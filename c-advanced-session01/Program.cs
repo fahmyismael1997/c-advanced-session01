@@ -24,10 +24,29 @@
             /*:What are multiple type parameters? Write Pair<TKey, 
              TValue>.*/
 
-            Pair<string,int> pair=new Pair<string, int>("bus",13);
-            Console.WriteLine(pair);
+            //Pair<string,int> pair=new Pair<string, int>("bus",13);
+            //Console.WriteLine(pair);
 
             #endregion
+
+            #region Question 4
+            /*What is a generic method? Write Swap<T> method. */
+            //generic method can take any type and make a proccess on it 
+            int a=10, b=20;
+            Console.WriteLine($"a={a} , b={b}");
+
+            Swap<int>(ref a,ref b);
+
+            Console.WriteLine($"a={a} , b={b}");
+            #endregion
         }
+
+        public static void Swap<T>(ref T a, ref T b) 
+        
+        {
+            (a, b) = (b, a);
+        
+        }
+
     }
 }
