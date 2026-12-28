@@ -80,7 +80,14 @@
             //Q10:  What is the interface constraint? Write an example.
 
             // if T a interface mean is implemented this interface 
-            // // where T : IRepository
+            // where T : IRepository
+            #endregion
+
+            #region Question 11
+            //Q11: What is the base class constraint? Write an example.
+            // if T is a chiled if this bese class 
+
+            //public class fulltime<T>where T : Parson
             #endregion
         }
 
