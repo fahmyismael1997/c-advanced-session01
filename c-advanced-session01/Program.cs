@@ -32,12 +32,19 @@
             #region Question 4
             /*What is a generic method? Write Swap<T> method. */
             //generic method can take any type and make a proccess on it 
-            int a=10, b=20;
-            Console.WriteLine($"a={a} , b={b}");
 
-            Swap<int>(ref a,ref b);
+            //int a = 10, b = 20;
+            //Console.WriteLine($"a={a} , b={b}");
 
-            Console.WriteLine($"a={a} , b={b}");
+            //Swap<int>(ref a, ref b);
+
+            //Console.WriteLine($"a={a} , b={b}");
+            #endregion
+
+            #region Question 5
+            //Q5: Write a generic method FindMax < T > that finds maximum value
+
+            Console.WriteLine( FindMax<int>(10,20));
             #endregion
         }
 
@@ -46,6 +53,11 @@
         {
             (a, b) = (b, a);
         
+        }
+
+        public static T FindMax<T>(T a,T b) where T : IComparable<T> 
+        {
+            return a.CompareTo(b) > 0 ?a: b;
         }
 
     }
