@@ -88,6 +88,13 @@
             // if T is a chiled if this bese class 
 
             //public class fulltime<T>where T : Parson
+
+            #endregion
+
+            #region Question 12
+            //Q12: How do you apply multiple constraints? Write an example.
+            //if T is a multiple of these Types like class ,interface , parameter less constractor
+            ////public class fulltime<T>where T : Parson,IRepository,new()
             #endregion
         }
 
