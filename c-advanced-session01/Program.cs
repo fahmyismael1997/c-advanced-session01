@@ -68,6 +68,13 @@
             // where T : class
 
             #endregion
+
+            #region Question 9
+            //Q9: What is the 'new()' constraint? Write an example. 
+
+            //if T a any class or struct or build in types have constractor parameter less
+            // where T : new()
+            #endregion
         }
 
         public static void Swap<T>(ref T a, ref T b) 
