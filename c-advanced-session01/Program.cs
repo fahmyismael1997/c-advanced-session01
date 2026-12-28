@@ -75,6 +75,13 @@
             //if T a any class or struct or build in types have constractor parameter less
             // where T : new()
             #endregion
+
+            #region Question 10
+            //Q10:  What is the interface constraint? Write an example.
+
+            // if T a interface mean is implemented this interface 
+            // // where T : IRepository
+            #endregion
         }
 
         public static void Swap<T>(ref T a, ref T b) 
