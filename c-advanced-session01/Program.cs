@@ -10,6 +10,14 @@
             //Generic class is a class allow to take any Types can store in it 
             // genarics help to type safe, Resubilty, best of preformance (don`t make boxing and unboxing),clean code
             #endregion
+
+            #region Question 2
+            /*Q2: Write a generic class Container<T> with Add and Get 
+            methods.*/
+            Container<string> container = new Container<string>();
+            container.Add("Car");
+            Console.WriteLine(container.Get());
+            #endregion
         }
     }
 }
