@@ -50,7 +50,15 @@
             #region Question 6
             //Q6: What is a generic interface? Write IRepository<T>. 
             // generic interface : can interface can make any type and also i make conctract any thing implemet this interface can type of it
-             
+
+            #endregion
+
+            #region Question 7
+            //Q7: What is the 'struct' constraint? Write an example.
+
+            // if T is a stract can make only or any value types can do with this function 
+            //like where T : struct
+            
             #endregion
         }
 
