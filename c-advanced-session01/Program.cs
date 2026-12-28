@@ -44,7 +44,13 @@
             #region Question 5
             //Q5: Write a generic method FindMax < T > that finds maximum value
 
-            Console.WriteLine( FindMax<int>(10,20));
+            //Console.WriteLine( FindMax<int>(10,20));
+            #endregion
+
+            #region Question 6
+            //Q6: What is a generic interface? Write IRepository<T>. 
+            // generic interface : can interface can make any type and also i make conctract any thing implemet this interface can type of it
+             
             #endregion
         }
 
