@@ -101,7 +101,24 @@
             //Q13: What does the 'default' keyword do in generics? 
             //will return the defult value of the type at runTime like int =0,string =null 
             #endregion
+
+            #region Question 14
+            //Q14: Write a SafeList<T> that returns default when the index is invalid.
+            safeList<int> list = new safeList<int>();
+            list.Add(1);
+            list.Add(2);
+            list.Add(3);
+            list.Add(4);
+           
+            list.PrintList();
+            Console.WriteLine(list.Get(10));
+            #endregion
+
+
+
         }
+
+
 
         public static void Swap<T>(ref T a, ref T b) 
         
