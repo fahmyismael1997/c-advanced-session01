@@ -104,15 +104,23 @@
 
             #region Question 14
             //Q14: Write a SafeList<T> that returns default when the index is invalid.
-            safeList<int> list = new safeList<int>();
-            list.Add(1);
-            list.Add(2);
-            list.Add(3);
-            list.Add(4);
-           
-            list.PrintList();
-            Console.WriteLine(list.Get(10));
+            //safeList<int> list = new safeList<int>();
+            //list.Add(1);
+            //list.Add(2);
+            //list.Add(3);
+            //list.Add(4);
+
+            //list.PrintList();
+            //Console.WriteLine(list.Get(10));
             #endregion
+
+            #region Question 15
+            //Q15: What is covariance? Explain the 'out' keyword.
+            //i mean T is a output Type only it that can`t be a Result of funvtion (Return type) , in the same away of in inhertants
+
+
+            #endregion
+
 
 
 
