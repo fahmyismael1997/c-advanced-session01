@@ -132,7 +132,11 @@
             //contravariance: Taka a data by in ,in the Reverse away inheritance
             #endregion
 
+            #region Question 18
+            //Q18: How do static members work in generic types?
+            //static mempers is creat with any new type, i mean if we have static couter will count from zero with any defferant type 
 
+            #endregion
         }
 
 
