@@ -137,6 +137,12 @@
             //static mempers is creat with any new type, i mean if we have static couter will count from zero with any defferant type 
 
             #endregion
+
+            #region Question 19
+            //Q19: How can you inherit from a generic class?
+
+            //Uses the same : inheritance syntax. In multi-level inheritance, a generic type parameter flows down only if each intermediate class keeps it open and forwards it; if an intermediate class closes it (Person<string>), lower levels don't automatically receive T.
+            #endregion
         }
 
 
