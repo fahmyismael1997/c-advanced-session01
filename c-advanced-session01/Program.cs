@@ -126,6 +126,11 @@
             // mean T is a input only it is a parmater of function ,in the Reverse away inheritance
             #endregion
 
+            #region Question 17
+            //Q17: What is the difference between covariance and contravariance ?
+            //covariance: Return a data by out , in the same away of in inhertants
+            //contravariance: Taka a data by in ,in the Reverse away inheritance
+            #endregion
 
 
         }
