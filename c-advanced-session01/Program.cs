@@ -1,4 +1,6 @@
-﻿namespace c_advanced_session01
+﻿using System.ComponentModel;
+
+namespace c_advanced_session01
 {
     internal class Program
     {
@@ -141,8 +143,18 @@
             #region Question 19
             //Q19: How can you inherit from a generic class?
 
-            //Uses the same : inheritance syntax. In multi-level inheritance, a generic type parameter flows down only if each intermediate class keeps it open and forwards it; if an intermediate class closes it (Person<string>), lower levels don't automatically receive T.
+            //Uses the same : inheritance syntax. In multi-level inheritance,
+            //a generic type parameter flows down only if each intermediate class keeps it open and forwards it, if an intermediate class closes it (Person<string>), lower levels don't automatically receive T.
             #endregion
+
+            #region Question 20
+            /*Q20: Complete Exercise - Create a generic Cache<TKey, 
+            TValue > with Add, Get, Remove, Contains, and expiration support.*/
+
+
+            #endregion
+
+
         }
 
 
